@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fast Food Order Form</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff3ec;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .form-container {
+      max-width: 500px;
+      margin: auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #ff4d00;
+      margin-bottom: 25px;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-top: 15px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #ff4d00;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      margin-top: 25px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e84300;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>🍟 FastBite & Chill Shakes Order Form</h2>
+    <form action="confirm-order.html" method="GET">
+      <label for="item">Select Food Item</label>
+      <select id="item" name="item" required>
+        <option value="">-- Choose an item --</option>
+        <option value="Burger">Burger 🍔</option>
+        <option value="Milkshake">Milkshake 🥤</option>
+        <option value="Waffles">Waffles 🧇</option>
+        <option value="Mojito">Mojito 🍹</option>
+        <option value="French Fries">Chicken Wings 🍗</option>
+      </select>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" min="1" required>
+
+      <label for="address">Delivery Address</label>
+      <textarea id="address" name="address" rows="4" required placeholder="Enter full address here"></textarea>
+
+      <label for="payment">Payment Method</label>
+      <select id="payment" name="payment" required>
+        <option value="">-- Select payment --</option>
+        <option value="Cash on Delivery">Cash on Delivery</option>
+        <option value="UPI">UPI</option>
+        <option value="Card">Credit/Debit Card</option>
+      </select>
+    <button type="submit">Confirm Order</button>
+    </form>
+  </div>
+</body>
+</html>
